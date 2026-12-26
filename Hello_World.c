@@ -20,3 +20,17 @@ int main(){
 
     return 0;
 }
+
+// Constants are fixed values that do not change during the execution of a program. In C programming, constants can be defined using the `const` keyword or by using preprocessor directives like `#define`.
+
+// 32 Keywords in C programming are reserved words that have special meanings and cannot be used as identifiers (variable names, function names, etc.). Some of the keywords in C include `int`, `float`, `return`, `if`, `else`, `while`, `for`, `switch`, `case`, `break`, `continue`, `void`, `const`, and many others.
+
+#include<stdio.h>
+
+int main(){
+    int age = 21;
+    float pi = 3.14;
+    char hashtag = '#';
+
+    return 0;
+}
