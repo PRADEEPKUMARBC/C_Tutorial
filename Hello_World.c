@@ -27,6 +27,12 @@ int main(){
 
 #include<stdio.h>
 
+// this code displays the how datatypes works in the C programming language.
+
+/* This is the multiple line comment.
+    you can write anything here and it will not be executed by the compiler.
+*/
+
 int main(){
     int age = 21;
     float pi = 3.14;
