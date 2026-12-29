@@ -6,20 +6,20 @@
 // }
 
 
-#include<stdio.h>
+// #include<stdio.h>
 
-int main(){
+// int main(){
 
-    int number = 20;
-    float pi = 3.14;
-    int age = 25;
-    char grade = 'A';
+//     int number = 20;
+//     float pi = 3.14;
+//     int age = 25;
+//     char grade = 'A';
 
-    int a = 10;
-    int b = 5;
+//     int a = 10;
+//     int b = 5;
 
-    return 0;
-}
+//     return 0;
+// }
 
 // Constants are fixed values that do not change during the execution of a program. In C programming, constants can be defined using the `const` keyword or by using preprocessor directives like `#define`.
 
@@ -33,10 +33,33 @@ int main(){
     you can write anything here and it will not be executed by the compiler.
 */
 
-int main(){
-    int age = 21;
-    float pi = 3.14;
-    char hashtag = '#';
+// int main(){
+//     int age = 21;
+//     float pi = 3.14;
+//     char hashtag = '#';
 
+//     return 0;
+// }
+
+
+#include<stdio.h>
+
+int main(){
+
+    printf("Hello World\n");
+    printf("Hello World\n");
+    printf("Hello World\n");
+    printf("Hello World\n");
+    printf("Hello World\n");
+    return 0;
+}
+
+// Variable , DataTypes, Input, Output
+
+# include<stdio.h>
+
+int main() {
+    int age = 22;
+    printf("My age is %d\n", age);
     return 0;
 }
